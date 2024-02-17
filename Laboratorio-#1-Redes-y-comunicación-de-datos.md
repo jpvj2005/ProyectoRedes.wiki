@@ -2,9 +2,9 @@
 
 INTRODUCCIÓN
 
-En la era digital actual, el acceso a plataformas de entretenimiento en línea han experimentado un cambio significativo, convirtiéndose en un elemento esencial en la vida diaria de las personas. La rápida evolución de la tecnología ha superado los límites, transformando la forma en que consumimos contenidos audiovisuales, esto ha llevado a plataformas como Netflix a tener un papel central en la sociedad actual, brindando acceso a un gran contenido de series y peliculas que pueden ser disfrutadas desde la comodidad de nuestros hogares. 
+En la era digital actual, el acceso a plataformas de entretenimiento en línea han experimentado un cambio significativo, convirtiéndose en un elemento esencial en la vida diaria de las personas. La rápida evolución de la tecnología ha superado los límites, transformando la forma en que consumimos contenidos audiovisuales, esto ha llevado a plataformas como Netflix a tener un papel central en la sociedad actual, brindando acceso a un gran contenido de series y películas que pueden ser disfrutadas desde la comodidad de nuestros hogares. 
 
-En este contexto, el objetivo principal es que Anita González y a sus familiares puedan explorar la página web de Netflix (netflix.com) desde la comodidad de su hogar, ya sea a través de sus computadoras personales o dispositivos móviles. Este desafío requiere implementar una red eficiente y sistemas de comunicación de datos que garanticen una experiencia fluida y sin contratiempos, permitiendo así disfrutar de la amplia gama de contenido que ofrece la plataforma. Es por esto que exploraremos las posibles soluciones para asegurar una conexión óptima y accesible para Anita y su familia. 
+En este contexto, el objetivo principal es que Anita González y sus familiares puedan explorar la página web de Netflix (netflix.com) desde la comodidad de su hogar, ya sea a través de sus computadoras personales o dispositivos móviles. Este desafío requiere implementar una red eficiente y sistemas de comunicación de datos que garanticen una experiencia fluida y sin contratiempos, permitiendo así disfrutar de la amplia gama de contenido que ofrece la plataforma. Es por esto que exploraremos las posibles soluciones para asegurar una conexión óptima y accesible para Anita y su familia. 
 
 ELEMENTONS DE RED UTILIZADOS
 
