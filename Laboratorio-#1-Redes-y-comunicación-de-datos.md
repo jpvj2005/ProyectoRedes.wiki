@@ -34,9 +34,9 @@ Empezamos colocando los dispositivos terminales, el Wireless router, el cable mo
 
 Posteriormente, en la interfaz gráfica de usuario del Wireless router configuramos la red doméstica, nos aseguramos de que el servidor DHCP este habilitado y le asignamos una DNS. Para la laptop, le colocamos el módulo WPC300N para poder conectarla de manera inalámbrica a la red doméstica. 
 
-En la computadora de mesa, al acceder a la configuración ip de la interfaz del fastEthernet que usamos anteriormente para conectar al router, habilitamos la opción de DHCP para que se le asigne de manera automática la dirección ip, mascara de subred, Gateway y DNS (este paso es crucial para la solución del reto). En el servidor de Netflix activamos el server DHCP y lo configuramos, luego activamos el servicio DNS para terminar configurar el servidor de Netflix desde la pestaña de configuraciones donde le asignamos su DNS y Gateway, a su vez nos aseguramos de que este bien configurada la interfaz fastEthernet del servidor que permite su conectividad a la nube. 
+En la computadora de mesa, al acceder a la configuración ip de la interfaz del fastEthernet que usamos anteriormente para conectar al router, habilitamos la opción de DHCP para que se le asigne de manera automática la dirección ip, mascara de subred, Gateway y DNS (este paso es crucial para la solución del reto). En el servidor de Netflix activamos el server DHCP y lo configuramos, luego activamos el servicio DNS para terminar configurar el servidor de Netflix desde la pestaña de configuraciones donde le asignamos su DNS y Gateway, a su vez nos aseguramos de que este bien configurada la interfaz fastEthernet del servidor que permite su conectividad a la nube. [5]
 
-Para terminar, verificamos la conectividad accediendo a la url de netflix.com desde la computadora de mesa y la laptop de la red doméstica, luego de tener éxito en este proceso añadimos a la red un smartphone que así como los otros nodos terminales, tambien pudo acceder al sitio web de netflix.com. 
+Para terminar, verificamos la conectividad accediendo a la url de netflix.com desde la computadora de mesa y la laptop de la red doméstica, luego de tener éxito en este proceso añadimos a la red un smartphone que así como los otros nodos terminales, tambien pudo acceder al sitio web de netflix.com.  
 
 PROTOCOLOS QUE EVIDENCIAMOS EN LA RED
 
@@ -74,4 +74,4 @@ REFERENCIAS
 
 [4] KeepCoding, (2023), “¿Qué es el protocolo HTTP?”, KeepCoding. Disponible en: https://keepcoding.io/blog/que-es-el-protocolo-http/
 
-(Para poder solucionar el laboratorio nos apoyamos en el siguiente video )C.Flores, "CREAR UNA RED SIMPLE CON PACKET TRACER", YouTube, 2020. [En línea]. Disponible en: https://www.youtube.com/watch?v=FA0D6bQjPg4
+[5 ]C.Flores, "CREAR UNA RED SIMPLE CON PACKET TRACER", YouTube, 2020. [En línea]. Disponible en: https://www.youtube.com/watch?v=FA0D6bQjPg4
