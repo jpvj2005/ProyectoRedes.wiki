@@ -1,6 +1,3 @@
-LABORATORIO #1 REDES Y COMUNICACION DE DATOS
- 
-
 INTRODUCCION
 
 En la era digital contemporánea, el acceso a plataformas de entretenimiento en línea ha experimentado un cambio significativo, convirtiéndose en un elemento esencial y omnipresente en la vida diaria de las personas. La rápida evolución de la tecnología ha trascendido los límites, transformando la forma en que consumimos contenidos audiovisuales. La omnipresente conexión y la diversificación de las ofertas de entretenimiento han llevado a plataformas como Netflix a un papel central en el tejido digital de la sociedad actual, brindando acceso instantáneo a un vasto universo de contenidos multimedia desde la comodidad de sus hogares. 
@@ -40,6 +37,7 @@ En la computadora de mesa, al acceder a la configuración ip de la interfaz del 
 Para terminar, verificamos la conectividad accediendo a la url de netflix.com desde la computadora de mesa y la laptop de la red doméstica, luego de tener éxito en este proceso añadimos a la red un smartphone que así como los otros nodos terminales, tambien pudo acceder al sitio web de netflix.com. 
 
 PROTOCOLOS QUE EVIDENCIAMOS EN LA RED
+
 IP: Esto significa "protocolo de Internet que es el conjunto de reglas que rigen el formato de los datos enviados a través de Internet o la red local."[1] 
 
 DNS:” El DNS (Sistema de Nombres de Dominio) es un sistema fundamental que asocia nombres de dominio a direcciones IP” [2] 
