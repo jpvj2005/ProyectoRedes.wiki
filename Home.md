@@ -1,2 +1,0 @@
-puede ver algo?
-
