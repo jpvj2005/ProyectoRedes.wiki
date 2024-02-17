@@ -8,6 +8,7 @@ En la era digital contemporánea, el acceso a plataformas de entretenimiento en 
 En este contexto, el objetivo principal es habilitar a Anita González y a sus familiares para explorar la página web de Netflix, netflix.com, desde la comodidad de sus hogares, ya sea a través de sus computadoras personales o dispositivos móviles. Este desafío implica implementar una red eficiente y sistemas de comunicación de datos que garanticen una experiencia fluida y sin contratiempos, permitiendo así disfrutar de la amplia gama de contenido de la plataforma. En este contexto, exploraremos las posibles soluciones y consideraciones para asegurar una conexión óptima y accesible para Anita González y su familia. 
 
 ELEMENTONS DE RED UTILIZADOS
+
 -Laptop  
 
 -Modulo WPC300N 
